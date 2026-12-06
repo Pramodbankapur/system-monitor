@@ -83,3 +83,6 @@ System uptime information
 This project is part of my hands-on learning journey in Linux administration, Bash scripting, Git, and DevOps.
 
 **Author:** Pramodbankapur
+
+Future Improvements:
+Checking a SSH connection.
