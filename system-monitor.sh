@@ -49,3 +49,24 @@ else
 	echo "ssh is active..!"
 fi
 
+echo ""
+echo "Checking internet connectivity..."
+ping -c 2 -W 2 8.8.8.8 > /dev/null 2>&1
+intout=$?
+if [ "$intout" -ne 0 ]; then
+	echo "the internet connectivity is not good/disconnected...!"
+else 
+	echo "the internet connectivity is good."
+fi
+
+echo ""
+echo "Checking DNS connection..."
+getent hosts google.com > /dev/null 2>&1
+dnsout=$?
+if [ "$dnsout" -ne 0 ]; then
+	echo "DNS have some issue..!"
+else
+	echo "DNS is working fine."
+
+fi
+
